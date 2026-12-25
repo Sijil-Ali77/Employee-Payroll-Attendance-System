@@ -123,7 +123,7 @@ Screenshots of the following operations will be added:
 
 | No. | Name | Responsibility |
 |---|---|---|
-| 1 | Prithvi Raj | DataBase Developer |
+| 1 | Pirthvy Raj | DataBase Developer |
 | 2 | Shubham Bhagia | Python Developer |
 | 3 | Tushar lokhwani | FrontEnd Developer |
 | 4 | Sijil Ali | Git & Github Manager |
